@@ -15,3 +15,4 @@
 ##Milestone Targets
 ### Create DB
 1. Create SQL file for implementing ERD: Kevin
+   + https://github.com/mromerom/CS4320-FP/commit/ace4f984a05e68543760c96618a476b676e52464
