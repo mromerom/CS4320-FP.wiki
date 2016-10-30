@@ -5,4 +5,13 @@
 * 2:00 pm to 
 
 ##Attendees
-1. 
+1. Ryan Jones
+2. Matthew Schwarz
+3. Matthew Romero Moore
+4. Kevin Free
+5. Ryan Tray
+6. Jonathon Israel
+
+##Milestone Targets
+### Create DB
+1. Create SQL file for implementing ERD: Kevin
