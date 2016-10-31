@@ -1,4 +1,5 @@
 #Sprint 1
+
 ##Meeting 1 Location/Time:
 * Lafferre Hall, Outside C1244
 * Thursday, October 27th, 2016
@@ -12,12 +13,12 @@
 5. Ryan Tray
 6. Kevin Free
  
-##Meeting Location/Time
+##Meeting 2 Location/Time:
 * Lafferre Hall, Room W2003
 * Sunday, October 30th, 2016
 * 2:00 pm to 5:45 pm
 
-##Attendees
+##Attendees:
 1. Ryan Jones
 2. Matthew Schwarz
 3. Matthew Romero Moore
@@ -25,19 +26,19 @@
 5. Ryan Tray
 6. Jonathon Israel
 
-##Meeting Location/Time
+##Meeting 3 Location/Time:
 * Lafferre Hall, Room W2003
 * Sunday, October 30th, 2016
 * 1:00 pm to 4:30 pm
 
-##Attendees
+##Attendees:
 1. Matthew Romero Moore
 2. Kevin Free
 3. Ryan Tray
 4. Jonathon Israel
 
-##Milestone Targets
-### Create DB
+##Milestone Targets:
+### Create DB:
 1. Create SQL file for implementing ERD: Kevin Free
     + https://github.com/mromerom/CS4320-FP/commit/ace4f984a05e68543760c96618a476b676e52464
 2. Establish web server and database:  Ryan Jones
@@ -47,7 +48,7 @@
     + Ryan Jones currently only member with access to database therefore can generate data but cannot implement.
     + 
 
-###General
+###General:
 1. Sprint Documentation: Jonathon Isreal, Ryan Tray
 2. Setup of Employment Development (make a home page): Kevin Free, Matthew Romero Moore
     + http://35.161.226.129/
