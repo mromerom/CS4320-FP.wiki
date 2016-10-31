@@ -34,6 +34,7 @@
 1. Matthew Romero Moore
 2. Kevin Free
 3. Ryan Tray
+4. Jonathon Israel
 
 ##Milestone Targets
 ### Create DB
@@ -44,6 +45,7 @@
     + https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit
 4. Seed data for development: Matthew Romero Moore
     + Ryan Jones currently only member with access to database therefore can generate data but cannot implement.
+    + 
 
 ###General
 1. Sprint Documentation: Jonathon Isreal, Ryan Tray
