@@ -13,3 +13,6 @@
 * Testing to verify that the site displays correctly at all window sizes.  This can be accomplished by manually adjusting the web browser window size while viewing the webpages.  
 * Verify that any and all forms used collect and store data correctly.  This can be tested by printing forms after completing a form.
 * Testing to verify that permissions correctly limit and grant abilities in reference to uploaded files.  This can be tested by creating users with different permissions and trying manipulate aspects of files that they are not supposed to be able to.
+* Create custom page to display upon 404 errors
+* Testing to verify accessibility.  This entails ensuring that all important aspects of webpage have titles that can be read by a speech program for visual impaired users.
+* Testing to validate that all css aspects of site work as planned.  This entails manually visiting the site and checking all attributes such as on:hover etc.
