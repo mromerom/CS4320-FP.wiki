@@ -52,7 +52,7 @@
 1. Sprint Documentation: Jonathon Isreal, Ryan Tray
 2. Setup of Employment Development (make a home page): Kevin Free, Matthew Romero Moore
     + http://35.161.226.129/
-3. Organize Github Repository: Ryan Tray
+3. Organize Github Repository: Ryan Tray, Matthew Romero Moore
     + https://github.com/mromerom/CS4320-FP/
 
 ###User Interface:
