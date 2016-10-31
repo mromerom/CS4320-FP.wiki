@@ -8,3 +8,4 @@
 * For searching the database for a manifest, we will test it by running a search query and displaying the result(s). In a success scenario, the database returns the proper manifests or accurately says that the searched for manifest does not exist. In a failure scenario, the results do not reflect what is in the database.
 * We will test downloading a manifest. In a success scenario, the browser will handle a file download to the user’s machine and the correct file is downloaded. In a failure scenario, an incorrect file or no file at all is downloaded.
 * Testing all input locations for SQL injections.
+* For searching on a manifest, we will test it by running a search query and displaying the result(s).  In a success scenario, the database returns the proper data sets or other associated files or accurately says that the searched for manifest does not exist.  In a failure scenario, the results do not reflect what is in the database.
