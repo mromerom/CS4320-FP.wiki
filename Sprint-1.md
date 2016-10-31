@@ -63,4 +63,4 @@
 
 ###Testing:
 1. Describe tests for different scenarios: Kevin Free
-    + https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit
+    + https://github.com/mromerom/CS4320-FP/wiki/Testing
