@@ -23,4 +23,11 @@
 3. Matthew Romero Moore
 4. Kevin Free
 
+##Meeting 3 Location/Time:
+* Lafferre Hall, W2003
+* Wednesday, November 9th, 2016
+* 4:00 to 7:00
 
+###Attendees:
+1. Kevin Free
+2. Matthew Romero Moore
