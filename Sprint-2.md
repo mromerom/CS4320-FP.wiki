@@ -4,6 +4,7 @@
 * Lafferre Hall, Outside C1244
 * Thursday, October 3rd, 2016
 * 2:00 pm to 3:00 pm
+
 ##Attendees:
 1. Matthew Schwarz
 2. Matthew Romero Moore
@@ -15,6 +16,7 @@
 * Lafferre Hall, W2003
 * Monday, November 7th, 2016
 * 7:30 pm to 9:30 pm
+
 ##Attendees:
 1. Ryan Jones
 2. Matthew Schwarz
