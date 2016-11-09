@@ -1,15 +1,24 @@
-Meeting 2 Location/Time:
+#Sprint 2
 
-Lafferre Hall, Outside C1244
-Thursday, November 3th, 2016
-2:00 pm to 3:00 pm
-Attendees:
+##Meeting 1 Location/Time:
+* Lafferre Hall, Outside C1244
+* Thursday, October 3rd, 2016
+* 2:00 pm to 3:00 pm
+###Attendees:
+1. Matthew Schwarz
+2. Matthew Romero Moore
+3. Jonathon Isreal
+4. Ryan Tray
+5. Kevin Free
 
-Ryan Jones
-Matthew Schwarz
-Matthew Romero Moore
-Jonathon Isreal
-Ryan Tray
-Kevin Free
+##Meeting 2 Location/Time:
+* Lafferre Hall, W2003
+* Monday, November 7th, 2016
+* 7:30 pm to 9:30 pm
+###Attendees:
+1. Ryan Jones
+2. Matthew Schwarz
+3. Matthew Romero Moore
+4. Kevin Free
 
 
