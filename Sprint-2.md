@@ -5,7 +5,7 @@
 * Thursday, October 3rd, 2016
 * 2:00 pm to 3:00 pm
 
-##Attendees:
+###Attendees:
 1. Matthew Schwarz
 2. Matthew Romero Moore
 3. Jonathon Isreal
