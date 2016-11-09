@@ -17,7 +17,7 @@
 * Monday, November 7th, 2016
 * 7:30 pm to 9:30 pm
 
-##Attendees:
+###Attendees:
 1. Ryan Jones
 2. Matthew Schwarz
 3. Matthew Romero Moore
