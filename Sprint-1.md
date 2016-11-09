@@ -5,7 +5,7 @@
 * Thursday, October 27th, 2016
 * 2:00 pm to 3:00 pm
 
-##Attendees:
+###Attendees:
 1. Ryan Jones
 2. Matthew Schwarz
 3. Matthew Romero Moore
@@ -18,7 +18,7 @@
 * Sunday, October 30th, 2016
 * 2:00 pm to 5:45 pm
 
-##Attendees:
+###Attendees:
 1. Ryan Jones
 2. Matthew Schwarz
 3. Matthew Romero Moore
@@ -31,7 +31,7 @@
 * Sunday, October 30th, 2016
 * 1:00 pm to 4:30 pm
 
-##Attendees:
+###Attendees:
 1. Matthew Romero Moore
 2. Kevin Free
 3. Ryan Tray
