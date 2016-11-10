@@ -2,7 +2,7 @@
 
 ##Meeting 1 Location/Time:
 * Lafferre Hall, Outside C1244
-* Thursday, October 3rd, 2016
+* Thursday, November 3rd, 2016
 * 2:00 pm to 3:00 pm
 
 ###Attendees:
@@ -31,3 +31,15 @@
 ###Attendees:
 1. Kevin Free
 2. Matthew Romero Moore
+
+##Meeting 4 Location/Time:
+* Lafferre Hall, Outside C1244
+* Thursday, November 10th, 2016
+* 2:00 pm to 3:00 pm
+
+###Attendees:
+1. Matthew Schwarz
+2. Matthew Romero Moore
+3. Jonathon Isreal
+4. Ryan Tray
+5. Kevin Free
