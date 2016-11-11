@@ -52,7 +52,7 @@
 * Created insert, update, and delete queries required
 
 ##Decision to Switch to MongoDB
-* As a group we were looking forward to what was required for this project to do and the limitations of MySQL and learned about MongoDB from another group and found that later on when we were going to have to use the database with JSON files that Mongo would be the better choice.  So we did some research and have slowly been making the change and learning as we go
+* As a group we were looking forward to what was required for this project to do and the limitations of MySQL and learned about MongoDB from another group and found that later on when we were going to have to use the database with JSON files that Mongo would be the better choice.  So we did some research and have slowly been making the change and learning as we go.  Before we switched we did get the login to work to with MySQL but have yet to get it working in MongoDB, we will be working on this over the weekend
 
 
 ##Changes Made to Requirements Analysis
