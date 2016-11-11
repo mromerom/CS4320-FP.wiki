@@ -45,16 +45,16 @@
 5. Kevin Free
 
 ##Milestone Targets:
-*Setup new server running MongoDB
-*Made our database
+* Setup new server running MongoDB
+* Made our database
 
 
 ##Changes Made to Requirements Analysis
-*Edited Functional, Non-functional, and System requirements
-*Edited Activities List
-*Added a login use case
-*Fixed ERD
-*Developed Class List
-*Added Stub Calls
+* Edited Functional, Non-functional, and System requirements
+* Edited Activities List
+* Added a login use case
+* Fixed ERD
+* Developed Class List
+* Added Stub Calls
  
 
