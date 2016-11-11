@@ -46,7 +46,10 @@
 
 ##Milestone Targets:
 * Setup new server running MongoDB
-* Made our database
+* Made our database in MongoDB
+* Created users
+* Created UI Elements & Stub Calls for them
+* Created insert, update, and delete queries required
 
 
 ##Changes Made to Requirements Analysis
