@@ -51,6 +51,9 @@
 * Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis) 
 * Created insert, update, and delete queries required
 
+##Decision to Switch to MongoDB
+* As a group we were looking forward to what was required for this project to do and the limitations of MySQL and learned about MongoDB from another group and found that later on when we were going to have to use the database with JSON files that Mongo would be the better choice.  So we did some research and have slowly been making the change and learning as we go
+
 
 ##Changes Made to Requirements Analysis
 * Edited Functional, Non-functional, and System requirements
