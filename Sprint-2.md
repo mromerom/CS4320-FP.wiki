@@ -48,7 +48,9 @@
 * Setup new server running MongoDB
 * Made our database in MongoDB
 * Created users
-* Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis) 
+* Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis)
+###Queries
+ 
 * Created insert, update, and delete queries required
 
 ##Decision to Switch to MongoDB
