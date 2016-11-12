@@ -55,6 +55,9 @@
    + https://github.com/mromerom/CS4320-FP/commit/9bd7c95af16f0554366f8f5660fe6359ac65ff68
 2. Create login page: Matthew Schwarz
    + https://github.com/mromerom/CS4320-FP/commit/8fa2a76af9ad40bdf72f9b9413d03b6b279b1c1c
+3. Create Logout: Ryan Jones
+   + https://github.com/mromerom/CS4320-FP/commit/81e1d170e01ee5bc16c39bf6bc2907b4c77565f5
+
 
 ###Queries
 1. Insert and update queries for manifest, user insert queries: Matthew Morre
