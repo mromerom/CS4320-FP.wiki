@@ -45,12 +45,17 @@
 5. Kevin Free
 
 ##Milestone Targets:
+###UI
+1. Create beginnings of UI: Jonathon Israel
++ https://github.com/mromerom/CS4320-FP/commit/9bd7c95af16f0554366f8f5660fe6359ac65ff68
 * Setup new server running MongoDB
 * Made our database in MongoDB
 * Created users
 * Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis)
 ###Queries
- 
+1. Create insert queries:
+2. Create update queries:
+3. Create delete queries:
 * Created insert, update, and delete queries required
 
 ##Decision to Switch to MongoDB
