@@ -52,6 +52,7 @@
 * Made our database in MongoDB
 * Created users
 * Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis)
+
 ###Queries
 1. Insert and update queries for manifest, user insert queries:Matthew Morre
    + https://github.com/mromerom/CS4320-FP/commit/6592611fdfe3a04be964a730568f231ad9ce10b2
