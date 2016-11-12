@@ -59,6 +59,8 @@
    + https://github.com/mromerom/CS4320-FP/commit/4344e81fe0bc080df48dd24318b7f840f4407530
 2. Delete queries for manifest, insert queries for log: Kevin Free
    + https://github.com/mromerom/CS4320-FP/commit/94dde80d7039d1d075307c91bcf5c2f4a31b22f8
+3. Queries related to website functionality: Ryan Tray
+   + https://github.com/mromerom/CS4320-FP/commit/95165b66948ab2b61968cfe4429d2bbd84c98bba
 
 
 ##Decision to Switch to MongoDB
