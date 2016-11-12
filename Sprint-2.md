@@ -8,7 +8,7 @@
 ###Attendees:
 1. Matthew Schwarz
 2. Matthew Romero Moore
-3. Jonathon Isreal
+3. Jonathon Israel
 4. Ryan Tray
 5. Kevin Free
 
@@ -40,19 +40,21 @@
 ###Attendees:
 1. Matthew Schwarz
 2. Matthew Romero Moore
-3. Jonathon Isreal
+3. Jonathon Israel
 4. Ryan Tray
 5. Kevin Free
 
 ##Milestone Targets:
 ###Server
-1. Setup new server running MongoDB
-2. Create database in MongoDB
+1. Setup new server running MongoDB: Ryan Jones
+2. Create database in MongoDB: Ryan Jones
+3. Create users: Ryan Jones
 
 ###UI
 1. Create beginnings of UI: Jonathon Israel
    + https://github.com/mromerom/CS4320-FP/commit/9bd7c95af16f0554366f8f5660fe6359ac65ff68
-* Created users
+2. Create login page: Matthew Schwarz
+   + https://github.com/mromerom/CS4320-FP/commit/8fa2a76af9ad40bdf72f9b9413d03b6b279b1c1c
 
 ###Queries
 1. Insert and update queries for manifest, user insert queries: Matthew Morre
