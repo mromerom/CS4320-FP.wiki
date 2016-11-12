@@ -45,16 +45,16 @@
 5. Kevin Free
 
 ##Milestone Targets:
+###Server
+1. Setup new server running MongoDB
+2. Create database in MongoDB
 ###UI
 1. Create beginnings of UI: Jonathon Israel
    + https://github.com/mromerom/CS4320-FP/commit/9bd7c95af16f0554366f8f5660fe6359ac65ff68
-* Setup new server running MongoDB
-* Made our database in MongoDB
 * Created users
-* Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis)
 
 ###Queries
-1. Insert and update queries for manifest, user insert queries:Matthew Morre
+1. Insert and update queries for manifest, user insert queries: Matthew Morre
    + https://github.com/mromerom/CS4320-FP/commit/6592611fdfe3a04be964a730568f231ad9ce10b2
    + https://github.com/mromerom/CS4320-FP/commit/bb554f364f81cf78f3f3707213752e736eee3039
    + https://github.com/mromerom/CS4320-FP/commit/4344e81fe0bc080df48dd24318b7f840f4407530
