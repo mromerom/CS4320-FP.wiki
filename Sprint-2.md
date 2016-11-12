@@ -53,10 +53,13 @@
 * Created users
 * Created UI Elements & Stub Calls for them (page 24 of Requirements Analysis)
 ###Queries
-1. Create insert queries:
-2. Create update queries:
-3. Create delete queries:
-* Created insert, update, and delete queries required
+1. Insert and update queries for manifest, user insert queries:Matthew Morre
+   + https://github.com/mromerom/CS4320-FP/commit/6592611fdfe3a04be964a730568f231ad9ce10b2
+   + https://github.com/mromerom/CS4320-FP/commit/bb554f364f81cf78f3f3707213752e736eee3039
+   + https://github.com/mromerom/CS4320-FP/commit/4344e81fe0bc080df48dd24318b7f840f4407530
+2. Delete queries for manifest, insert queries for log: Kevin Free
+   + https://github.com/mromerom/CS4320-FP/commit/94dde80d7039d1d075307c91bcf5c2f4a31b22f8
+
 
 ##Decision to Switch to MongoDB
 * As a group we were looking forward to what was required for this project to do and the limitations of MySQL and learned about MongoDB from another group and found that later on when we were going to have to use the database with JSON files that Mongo would be the better choice.  So we did some research and have slowly been making the change and learning as we go.  Before we switched we did get the login to work to with MySQL but have yet to get it working in MongoDB, we will be working on this over the weekend
