@@ -35,7 +35,7 @@
 ##Meeting 4 Location/Time:
 * Lafferre Hall, Outside C1244
 * Thursday, November 10th, 2016
-* 2:00 pm to 3:00 pm
+* 2:00 pm to 3:30 pm
 
 ###Attendees:
 1. Matthew Schwarz
@@ -78,5 +78,9 @@
 * Fixed ERD
 * Developed Class List
 * Added Stub Calls
+* Added Glossary
+* Described screen sketches
+* Fixed table of contents
+* Included links to other parts of the project
  
 
