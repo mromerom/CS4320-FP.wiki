@@ -48,6 +48,7 @@
 ###Server
 1. Setup new server running MongoDB
 2. Create database in MongoDB
+
 ###UI
 1. Create beginnings of UI: Jonathon Israel
    + https://github.com/mromerom/CS4320-FP/commit/9bd7c95af16f0554366f8f5660fe6359ac65ff68
