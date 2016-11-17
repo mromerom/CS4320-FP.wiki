@@ -49,6 +49,7 @@
 
 ##Temporal Logic/web map
 ##Screenshots of Database
+##Basic structure for user guide
 
 ##Notes
 * Matthew Romero Moore and Ryan Jones are both working on a login. However, because it would take us a very long time to work on it, Matthew is working on doing it in node.js in a mongo database, and ryan is working on the same thing in php, and whoever gets their code working first is the one we are going to use.
