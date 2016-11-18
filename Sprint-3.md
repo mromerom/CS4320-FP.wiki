@@ -35,11 +35,16 @@
 ##Milestone Goals
 ###UI
 1. Search Page: Jonathon Israel
+   + https://github.com/mromerom/CS4320-FP/commit/622fb8c0bb113abc52ca84a0983a468ed2eb9676
 2. Main Page: Jonathon Israel
+   + https://github.com/mromerom/CS4320-FP/commit/5f814d001b942f866a9ce04e7ba48e7d7a6952cc
 3. Login
 4. Create Manifest: Jonathon Israel
+   + https://github.com/mromerom/CS4320-FP/commit/9c4c8b2923bd67837b545f9efbe65d25087c4b00
 5. View Manifest: Jonathon Israel
-6. Download Manifest
+   + https://github.com/mromerom/CS4320-FP/commit/d531a94cd01a6e78c0ecd053f1f3d6b07f778296
+6. Edit Manifest
+7. Ban Users
 
 ##Testing
 ###unit testing
