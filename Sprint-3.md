@@ -35,10 +35,10 @@
 ##Milestone Goals
 ###UI
 1. Search Page: Jonathon Israel
-2. Main Page
+2. Main Page: Jonathon Israel
 3. Login
-4. Create Manifest
-5. View Manifest
+4. Create Manifest: Jonathon Israel
+5. View Manifest: Jonathon Israel
 6. Download Manifest
 
 ##Testing
