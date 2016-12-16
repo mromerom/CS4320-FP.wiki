@@ -7,9 +7,8 @@ Reading about the project can be found [here](https://docs.google.com/document/d
 
 ### Pages:
 
-1. [Requirements Analysis](https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit)
-2. [Testing](https://github.com/mromerom/CS4320-FP/wiki/Testing)
-3. Due to our understanding of some of the expectations for this project changing during the process of working on it, we have included all of our sprint information and further documentation at the above link for Requirements Analysis ([here it is again](https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit))
+- [ALL DOCUMENTATION](https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit)
+- Due to our understanding of some of the expectations for this project changing during the process of working on it, we discontinued updating the other pages in this wiki. We have included all of our sprint information and further documentation at the above link ([here it is again](https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit))
 
 ### Team Members:
 **Ryan Jones**
