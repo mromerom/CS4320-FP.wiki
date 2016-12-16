@@ -3,6 +3,7 @@
 ### Summary:
 
 Group 8's interpretation and execution of the final project for Mizzou's CS 4320 final project, Fall Semester 2016.  
+Our current hosting of the site is [here](http://35.163.213.27/).  
 Reading about the project can be found [here](https://docs.google.com/document/d/1m3FqTsO6SGc3qSVYfpb05dCdGl8DNeI5blCduhCR75o/edit).
 
 ### Pages:
