@@ -12,10 +12,6 @@ Reading about the project can be found [here](https://docs.google.com/document/d
 - Due to our understanding of some of the expectations for this project changing during the process of working on it, we discontinued updating the other pages in this wiki. We have included all of our sprint information and further documentation at the above link ([here it is again](https://docs.google.com/document/d/1gqCiWDttDJLkn3M2BFf_7mWDLbvo3WhRCL0sMCFm3jc/edit))
 
 ### Team Members:
-**Ryan Jones**
-
-**Matthew Schwarz**
-
 **Matthew Romero Moore**
 
 **Kevin Free**
@@ -23,3 +19,7 @@ Reading about the project can be found [here](https://docs.google.com/document/d
 **Ryan Tray**
 
 **Jonathon Israel**
+
+**Ryan Jones**
+
+**Matthew Schwarz**
